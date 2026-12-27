@@ -6,35 +6,11 @@
       "name": "Você"
     }
   ],
-  "semanticColors": {
-    "BACKGROUND_PRIMARY": [
-      "#00000000"
-    ],
-    "BACKGROUND_SECONDARY": [
-      "#00000055"
-    ],
-    "BACKGROUND_TERTIARY": [
-      "#00000055"
-    ],
-    "BG_BASE_PRIMARY": [
-      "#00000000"
-    ],
-    "BG_BASE_SECONDARY": [
-      "#00000055"
-    ],
-    "BG_BASE_TERTIARY": [
-      "#00000055"
-    ],
-    "CHAT_BACKGROUND": [
-      "#00000000"
-    ]
-  },
   "background": {
-    "url":"https://raw.githubusercontent.com/daviantoniojessicaa-maker/Sei-l-/main/IMG-20261215-WA00151.jpg",
+    "url": "https://raw.githubusercontent.com/daviantoniojessicaa-maker/Sei-l-/main/IMG-20261215-WA00151.jpg",
     "blur": 0,
-    "alpha": 0.6
+    "alpha": 0.7
   },
-  "spec": 2
+  "spec": 3
 }
-
 
