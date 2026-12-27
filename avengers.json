@@ -6,9 +6,19 @@
       "name": "Você"
     }
   ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#00000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#00000066"
+    ],
+    "CHAT_BACKGROUND": [
+      "#00000000"
+    ]
+  },
   "background": {
-"url":"https://raw.githubusercontent.com/daviantoniojessicaa-maker/Sei-l-/main/IMG-20261215-WA00151.jpg",
-
+    "url": "https://githubusercontent.com",
     "blur": 0,
     "alpha": 0.8
   },
